@@ -1,0 +1,16 @@
+data/raw/
+data/clean/
+references/
+logs/
+results/reproduced/
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.ht2
+*.ht2l
+*.part
+*.rds
+.Rhistory
+.RData
+.Rproj.user/
