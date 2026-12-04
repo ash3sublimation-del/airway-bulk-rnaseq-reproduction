@@ -1,0 +1,5 @@
+run_accession	mate	filename	bytes	md5	url
+SRR1039508	1	SRR1039508_1.fastq.gz	1243786980	d57df747bc142e9850074d512ab9d6db	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR103/008/SRR1039508/SRR1039508_1.fastq.gz
+SRR1039508	2	SRR1039508_2.fastq.gz	1230997455	3331c6a9e0183ff9d398a3292dd45f66	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR103/008/SRR1039508/SRR1039508_2.fastq.gz
+SRR1039509	1	SRR1039509_1.fastq.gz	1144872640	49400c5685f36f830a277a59004b119d	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR103/009/SRR1039509/SRR1039509_1.fastq.gz
+SRR1039509	2	SRR1039509_2.fastq.gz	1152074727	ab4410a432cc18c1b9f10f93634e5310	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR103/009/SRR1039509/SRR1039509_2.fastq.gz

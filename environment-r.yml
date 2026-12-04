@@ -1,0 +1,11 @@
+name: airway-r
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - r-base=4.5.3
+  - bioconductor-airway=1.30.0
+  - bioconductor-deseq2=1.50.2
+  - bioconductor-summarizedexperiment=1.40.0
+  - r-ggplot2=4.0.4

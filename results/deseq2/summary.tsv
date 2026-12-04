@@ -1,0 +1,10 @@
+metric	value
+samples	8
+gene_rows	63677
+nonzero_genes	33469
+adjusted_pvalue_available	16782
+independent_filter_threshold	7.16384549201672
+upregulated	2211
+downregulated	1817
+CRISPLD2_log2_fold_change	2.63126712879632
+CRISPLD2_adjusted_pvalue	4.40059162113373e-46
